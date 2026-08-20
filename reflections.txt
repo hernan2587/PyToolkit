@@ -1,0 +1,11 @@
+Q1: What is a commit?
+
+A commit is a saved version of my project.
+
+Q2: What is the difference between push and pull?
+
+Push sends my changes to GitHub. Pull gets changes from GitHub to my computer.
+
+Q3: Why use a branch instead of editing main directly?
+
+A branch lets me make changes without changing the main version.
